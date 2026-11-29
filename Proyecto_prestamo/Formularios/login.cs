@@ -19,7 +19,9 @@ namespace Proyecto_prestamo
         {
 
             InitializeComponent();
-        
+
+  
+
             txt_contra.UseSystemPasswordChar = true;
 
         }
@@ -36,9 +38,7 @@ namespace Proyecto_prestamo
 
         private void btn_login_Click(object sender, EventArgs e)
         {
-            string consulta = @"SELECT COUNT(*) FROM user
-                                WHERE user = @user
-                                AND contrasena = @contra";
+            string consulta = @"SELECT COUNT(*) FROM user WHERE user = @user AND contrasena = @contra";
 
             try
             {
@@ -101,11 +101,6 @@ namespace Proyecto_prestamo
 
         }
 
-        private void txt_user_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
         private void lbl_user_Click(object sender, EventArgs e)
         {
 
@@ -117,15 +112,34 @@ namespace Proyecto_prestamo
         }
 
         private void txt_user_KeyPress(object sender, KeyPressEventArgs e)
+
         {
             if (e.KeyChar == (char)Keys.Enter)
                 txt_contra.Focus();
+         
         }
 
         private void txt_contra_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (e.KeyChar == (char)Keys.Enter)
                btn_login_Click(sender, e);
+        }
+
+        private void txt_user_KeyDown(object sender, KeyEventArgs e)
+        {
+    
+        }
+
+        private void txt_user_Enter(object sender, EventArgs e)
+        {
+            
+           
+        }
+
+        private void txt_user_KeyPress_1(object sender, KeyPressEventArgs e)
+        {
+          
+       
         }
     }
 }

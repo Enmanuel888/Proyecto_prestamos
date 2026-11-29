@@ -635,5 +635,25 @@ namespace Proyecto_prestamo
                 conexion.Close();
             }
         }
+
+        private void txt_documento_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (e.KeyChar == (char)Keys.Enter)
+                txt_nombre.Focus();
+           
+        }
+
+        private void txt_nombre_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (e.KeyChar == (char)Keys.Enter)
+                txt_apellido.Focus();
+         
+        }
+
+        private void txt_buscar_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (e.KeyChar == (char)Keys.Enter)
+               btn_buscar_ga_Click(sender, e);
+        }
     }
 }
