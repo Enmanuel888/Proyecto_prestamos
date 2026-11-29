@@ -8,7 +8,7 @@ namespace SistemaPrestamos.Data
     public static class Db
     {
         private static readonly string cadenaConexion =
-            "server=localhost;database=prestamo;uid=root;pwd=greciamora;";
+            "server=localhost;database=sistema_prestamos;uid=root;pwd=123456;";
 
         public static MySqlConnection GetConnection()
         {

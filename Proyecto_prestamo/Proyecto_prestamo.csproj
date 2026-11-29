@@ -161,6 +161,12 @@
     <Compile Include="cliente_control.Designer.cs">
       <DependentUpon>cliente_control.cs</DependentUpon>
     </Compile>
+    <Compile Include="Resources\tipo_prestamo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Resources\tipo_prestamo.Designer.cs">
+      <DependentUpon>tipo_prestamo.cs</DependentUpon>
+    </Compile>
     <Content Include="imagenes\arrow-rotate-right-solid.png" />
     <Content Include="imagenes\circle-xmark-solid %281%29.png" />
     <Content Include="imagenes\circle-xmark-solid.png" />
@@ -170,6 +176,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="cliente_control.resx">
       <DependentUpon>cliente_control.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\tipo_prestamo.resx">
+      <DependentUpon>tipo_prestamo.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="Resources\circle-xmark-solid %281%29.png" />
     <None Include="Resources\circle-xmark-solid.png" />
