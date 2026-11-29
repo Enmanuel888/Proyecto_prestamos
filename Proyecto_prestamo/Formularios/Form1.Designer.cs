@@ -225,6 +225,7 @@
             this.btn_reci.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
             this.btn_reci.TabIndex = 4;
             this.btn_reci.Text = "＄  Recibos de ingresos";
+            this.btn_reci.Click += new System.EventHandler(this.btn_reci_Click);
             // 
             // btn_reno
             // 

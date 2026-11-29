@@ -1,4 +1,5 @@
-﻿using SistemaPrestamos.Data;
+﻿using Proyecto_prestamo.Formularios;
+using SistemaPrestamos.Data;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -65,6 +66,11 @@ namespace Proyecto_prestamo
         private void btn_cliente_Click(object sender, EventArgs e)
         {
             MostrarControl(new cliente_control());
+        }
+
+        private void btn_reci_Click(object sender, EventArgs e)
+        {
+            MostrarControl(new ingresos());
         }
     }
 }
