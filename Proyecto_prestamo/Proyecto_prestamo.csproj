@@ -141,6 +141,9 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="cedula.cs" />
+    <Compile Include="Clases\cedula.cs" />
+    <Compile Include="Clases\consulta.cs" />
+    <Compile Include="Clases\Rncservice.cs" />
     <Compile Include="consulta.cs" />
     <Compile Include="data\Db.cs" />
     <Compile Include="Form1.cs">
