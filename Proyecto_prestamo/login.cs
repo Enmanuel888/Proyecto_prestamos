@@ -116,9 +116,16 @@ namespace Proyecto_prestamo
 
         }
 
-        private void txt_contra_TextChanged(object sender, EventArgs e)
+        private void txt_user_KeyPress(object sender, KeyPressEventArgs e)
         {
+            if (e.KeyChar == (char)Keys.Enter)
+                txt_contra.Focus();
+        }
 
+        private void txt_contra_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (e.KeyChar == (char)Keys.Enter)
+               btn_login_Click(sender, e);
         }
     }
 }

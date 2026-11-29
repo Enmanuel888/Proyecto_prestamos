@@ -64,7 +64,7 @@
             this.pnl_login.Sizable = true;
             this.pnl_login.Size = new System.Drawing.Size(343, 428);
             this.pnl_login.SmartBounds = true;
-            this.pnl_login.StartPosition = System.Windows.Forms.FormStartPosition.WindowsDefaultLocation;
+            this.pnl_login.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.pnl_login.TabIndex = 0;
             this.pnl_login.Text = "Login";
             this.pnl_login.Click += new System.EventHandler(this.pnl_login_Click);
@@ -146,7 +146,7 @@
             this.txt_contra.TabIndex = 5;
             this.txt_contra.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
             this.txt_contra.UseSystemPasswordChar = false;
-            this.txt_contra.TextChanged += new System.EventHandler(this.txt_contra_TextChanged);
+            this.txt_contra.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_contra_KeyPress);
             // 
             // txt_user
             // 
@@ -164,6 +164,7 @@
             this.txt_user.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
             this.txt_user.UseSystemPasswordChar = false;
             this.txt_user.TextChanged += new System.EventHandler(this.txt_user_TextChanged);
+            this.txt_user.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_user_KeyPress);
             // 
             // lbl_titulo
             // 

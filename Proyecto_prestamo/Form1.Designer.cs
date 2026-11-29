@@ -85,11 +85,11 @@
             this.contenido.Dock = System.Windows.Forms.DockStyle.Fill;
             this.contenido.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(250)))), ((int)(((byte)(250)))));
             this.contenido.LeftSideColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(44)))), ((int)(((byte)(61)))));
-            this.contenido.Location = new System.Drawing.Point(254, 5);
+            this.contenido.Location = new System.Drawing.Point(210, 5);
             this.contenido.Name = "contenido";
             this.contenido.RightSideColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(44)))), ((int)(((byte)(61)))));
             this.contenido.Side = ReaLTaiizor.Controls.NightPanel.PanelSide.Left;
-            this.contenido.Size = new System.Drawing.Size(784, 535);
+            this.contenido.Size = new System.Drawing.Size(828, 535);
             this.contenido.TabIndex = 1;
             // 
             // menu_lateral
@@ -107,7 +107,7 @@
             this.menu_lateral.Location = new System.Drawing.Point(5, 5);
             this.menu_lateral.Name = "menu_lateral";
             this.menu_lateral.Padding = new System.Windows.Forms.Padding(12, 15, 12, 0);
-            this.menu_lateral.Size = new System.Drawing.Size(249, 535);
+            this.menu_lateral.Size = new System.Drawing.Size(205, 535);
             this.menu_lateral.TabIndex = 0;
             // 
             // btn_das
@@ -128,7 +128,7 @@
             this.btn_das.PressedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(242)))), ((int)(((byte)(93)))), ((int)(((byte)(89)))));
             this.btn_das.PressedForeColor = System.Drawing.Color.White;
             this.btn_das.Radius = 1;
-            this.btn_das.Size = new System.Drawing.Size(205, 48);
+            this.btn_das.Size = new System.Drawing.Size(177, 48);
             this.btn_das.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
             this.btn_das.TabIndex = 0;
             this.btn_das.Text = "▦  Dashboard";
@@ -151,10 +151,11 @@
             this.btn_cliente.PressedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(242)))), ((int)(((byte)(93)))), ((int)(((byte)(89)))));
             this.btn_cliente.PressedForeColor = System.Drawing.Color.White;
             this.btn_cliente.Radius = 1;
-            this.btn_cliente.Size = new System.Drawing.Size(205, 48);
+            this.btn_cliente.Size = new System.Drawing.Size(177, 48);
             this.btn_cliente.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
             this.btn_cliente.TabIndex = 1;
             this.btn_cliente.Text = "♙  Clientes y garantes";
+            this.btn_cliente.Click += new System.EventHandler(this.btn_cliente_Click);
             // 
             // btn_tipo
             // 
@@ -174,7 +175,7 @@
             this.btn_tipo.PressedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(242)))), ((int)(((byte)(93)))), ((int)(((byte)(89)))));
             this.btn_tipo.PressedForeColor = System.Drawing.Color.White;
             this.btn_tipo.Radius = 1;
-            this.btn_tipo.Size = new System.Drawing.Size(205, 48);
+            this.btn_tipo.Size = new System.Drawing.Size(177, 48);
             this.btn_tipo.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
             this.btn_tipo.TabIndex = 2;
             this.btn_tipo.Text = "⚙  Tipos de préstamos";
@@ -197,7 +198,7 @@
             this.btn_apert.PressedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(242)))), ((int)(((byte)(93)))), ((int)(((byte)(89)))));
             this.btn_apert.PressedForeColor = System.Drawing.Color.White;
             this.btn_apert.Radius = 1;
-            this.btn_apert.Size = new System.Drawing.Size(205, 48);
+            this.btn_apert.Size = new System.Drawing.Size(177, 48);
             this.btn_apert.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
             this.btn_apert.TabIndex = 3;
             this.btn_apert.Text = "＋  Apertura de préstamos";
@@ -220,7 +221,7 @@
             this.btn_reci.PressedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(242)))), ((int)(((byte)(93)))), ((int)(((byte)(89)))));
             this.btn_reci.PressedForeColor = System.Drawing.Color.White;
             this.btn_reci.Radius = 1;
-            this.btn_reci.Size = new System.Drawing.Size(205, 48);
+            this.btn_reci.Size = new System.Drawing.Size(177, 48);
             this.btn_reci.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
             this.btn_reci.TabIndex = 4;
             this.btn_reci.Text = "＄  Recibos de ingresos";
@@ -243,7 +244,7 @@
             this.btn_reno.PressedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(242)))), ((int)(((byte)(93)))), ((int)(((byte)(89)))));
             this.btn_reno.PressedForeColor = System.Drawing.Color.White;
             this.btn_reno.Radius = 1;
-            this.btn_reno.Size = new System.Drawing.Size(205, 48);
+            this.btn_reno.Size = new System.Drawing.Size(177, 48);
             this.btn_reno.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
             this.btn_reno.TabIndex = 5;
             this.btn_reno.Text = "↻  Renovaciones";
@@ -266,7 +267,7 @@
             this.btn_consul.PressedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(242)))), ((int)(((byte)(93)))), ((int)(((byte)(89)))));
             this.btn_consul.PressedForeColor = System.Drawing.Color.White;
             this.btn_consul.Radius = 1;
-            this.btn_consul.Size = new System.Drawing.Size(205, 48);
+            this.btn_consul.Size = new System.Drawing.Size(177, 48);
             this.btn_consul.SmoothingType = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
             this.btn_consul.TabIndex = 6;
             this.btn_consul.Text = "⌕  Consultas e historial";

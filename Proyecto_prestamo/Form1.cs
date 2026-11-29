@@ -11,8 +11,20 @@ using System.Windows.Forms;
 
 namespace Proyecto_prestamo
 {
+
+
     public partial class Form1 : Form
     {
+
+        private void MostrarControl(UserControl control)
+        {
+            contenido.Controls.Clear();
+
+            control.Dock = DockStyle.Fill;
+
+            contenido.Controls.Add(control);
+        }
+
         public Form1(string username)
         {
             InitializeComponent();
@@ -20,6 +32,9 @@ namespace Proyecto_prestamo
             this.MinimumSize = System.Drawing.Size.Empty;
             this.WindowState = FormWindowState.Maximized;
             panel_nigth.Text = "PRESTAMO HERNANDEZ - : " + username;
+
+          
+
         }
 
         private void panel1_Click(object sender, EventArgs e)
@@ -45,6 +60,11 @@ namespace Proyecto_prestamo
         private void menuStrip1_ItemClicked_1(object sender, ToolStripItemClickedEventArgs e)
         {
 
+        }
+
+        private void btn_cliente_Click(object sender, EventArgs e)
+        {
+            MostrarControl(new cliente_control());
         }
     }
 }
