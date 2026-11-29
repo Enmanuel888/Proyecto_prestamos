@@ -130,7 +130,7 @@ namespace Proyecto_prestamo
         private void btn_guardar_Click(object sender, EventArgs e)
         {
             string consulta = @"
-        INSERT INTO clientes
+        INSERT INTO cliente
         (
             documento,
             nombres,
@@ -183,7 +183,7 @@ namespace Proyecto_prestamo
                         cmd.Parameters.AddWithValue("@telefono", txt_telefono.Text.Trim());
 
                         cmd.Parameters.AddWithValue("@limite_credito", Convert.ToDecimal(txt_limi.Text));
-                        cmd.Parameters.AddWithValue("@clasificacion", cmb_estado.Text);
+                        cmd.Parameters.AddWithValue("@clasificacion", cmb_clasificacion.Text);
 
                         cmd.ExecuteNonQuery();
                     }
@@ -203,7 +203,7 @@ namespace Proyecto_prestamo
         private void btn_modi_Click(object sender, EventArgs e)
         {
             string consulta = @"
-        UPDATE clientes SET
+        UPDATE cliente SET
             nombres = @nombres,
             apellidos = @apellidos,
             nacionalidad = @nacionalidad,
@@ -271,18 +271,18 @@ namespace Proyecto_prestamo
 
             if (rbtn_documento.Checked)
             {
-                consulta = @"SELECT * FROM clientes
+                consulta = @"SELECT * FROM cliente
                      WHERE documento LIKE CONCAT('%', @valor, '%')";
             }
             else if (rbt_nombre.Checked)
             {
-                consulta = @"SELECT * FROM clientes
+                consulta = @"SELECT * FROM cliente
                      WHERE nombres LIKE CONCAT('%', @valor, '%')
                      OR apellidos LIKE CONCAT('%', @valor, '%')";
             }
             else if (rbtn_correo.Checked)
             {
-                consulta = @"SELECT * FROM clientes
+                consulta = @"SELECT * FROM cliente
                      WHERE correo LIKE CONCAT('%', @valor, '%')";
             }
             else
@@ -314,7 +314,7 @@ namespace Proyecto_prestamo
 
                         if (dt.Rows.Count == 0)
                         {
-                            MessageBox.Show("No se encontraron clientes.");
+                            MessageBox.Show("No se encontraron cliente.");
                         }
                     }
                 }
@@ -322,6 +322,60 @@ namespace Proyecto_prestamo
             catch (Exception ex)
             {
                 MessageBox.Show("Error al buscar: " + ex.Message);
+            }
+        }
+
+        private void btn_buscar_ga_Click(object sender, EventArgs e)
+        {
+            string consulta = @"
+        SELECT *
+        FROM cliente
+        WHERE documento = @documento";
+
+            try
+            {
+                using (MySqlConnection conexion = new MySqlConnection(
+                    "server=localhost;database=sistema_prestamos;uid=root;pwd=greciamora;"))
+                {
+                    conexion.Open();
+
+                    using (MySqlCommand cmd = new MySqlCommand(consulta, conexion))
+                    {
+                        cmd.Parameters.AddWithValue(
+                            "@documento",
+                            txt_doc_ga.Text.Trim()
+                        );
+
+                        using (MySqlDataReader reader = cmd.ExecuteReader())
+                        {
+                            if (reader.Read())
+                            {
+                                txt_nombre_garante.Text = reader["nombres"].ToString();
+                                txt_ape_ga.Text = reader["apellidos"].ToString();
+                                txt_doc_ga.Text = reader["documento"].ToString();
+                                txt_direccion_ga.Text = reader["direccion"].ToString();
+                                txt_tel_ga.Text = reader["telefono"].ToString();
+                                txt_correo_ga.Text = reader["correo"].ToString();
+
+                                MessageBox.Show("Garante encontrado correctamente.");
+                            }
+                            else
+                            {
+                                MessageBox.Show("No se encontró ningún garante con ese documento.");
+
+                                txt_nombre_garante.Clear();
+                                txt_ape_ga.Clear();
+                                txt_direccion_ga.Clear();
+                                txt_tel_ga.Clear();
+                                txt_correo_ga.Clear();
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al buscar garante: " + ex.Message);
             }
         }
     }

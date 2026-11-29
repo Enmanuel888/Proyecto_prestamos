@@ -24,7 +24,7 @@ namespace Proyecto_prestamo
 
         }
         MySqlConnection conexion = new MySqlConnection(
- "server=localhost;database=prestamo;uid=root;pwd=greciamora;"
+ "server=localhost;database=sistema_prestamos;uid=root;pwd=greciamora;"
 );
 
        

@@ -28,7 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.nightPanel1 = new ReaLTaiizor.Controls.NightPanel();
             this.panel1 = new ReaLTaiizor.Controls.Panel();
             this.hope_tap = new ReaLTaiizor.Controls.HopeTabPage();
@@ -38,6 +39,8 @@
             this.btn_modi = new ReaLTaiizor.Controls.Button();
             this.btn_limpiar = new ReaLTaiizor.Controls.Button();
             this.panel_estado_credi = new ReaLTaiizor.Controls.CrownSectionPanel();
+            this.txt_correo = new System.Windows.Forms.TextBox();
+            this.nightLabel2 = new ReaLTaiizor.Controls.NightLabel();
             this.cmb_estado = new ReaLTaiizor.Controls.ComboBoxEdit();
             this.lbl_esta_clie = new ReaLTaiizor.Controls.NightLabel();
             this.cmb_clasificacion = new ReaLTaiizor.Controls.ComboBoxEdit();
@@ -87,6 +90,7 @@
             this.lbl_ape_ga = new ReaLTaiizor.Controls.NightLabel();
             this.tab_info = new System.Windows.Forms.TabPage();
             this.panel_datos_laborales = new ReaLTaiizor.Controls.CrownSectionPanel();
+            this.date_tiempo = new System.Windows.Forms.DateTimePicker();
             this.txt_tel_empresa = new System.Windows.Forms.TextBox();
             this.nightLabel20 = new ReaLTaiizor.Controls.NightLabel();
             this.txt_sueldo = new System.Windows.Forms.TextBox();
@@ -106,19 +110,16 @@
             this.txt_nombre_re1 = new System.Windows.Forms.TextBox();
             this.lbl_nombre_re1 = new ReaLTaiizor.Controls.NightLabel();
             this.lbl_tel1 = new ReaLTaiizor.Controls.NightLabel();
+            this.tab_consult = new System.Windows.Forms.TabPage();
+            this.rbtn_correo = new System.Windows.Forms.RadioButton();
+            this.rbt_nombre = new System.Windows.Forms.RadioButton();
+            this.rbtn_documento = new System.Windows.Forms.RadioButton();
+            this.btn_buscar_cli = new ReaLTaiizor.Controls.Button();
+            this.txt_buscar = new System.Windows.Forms.TextBox();
+            this.nightLabel3 = new ReaLTaiizor.Controls.NightLabel();
+            this.table_cliente = new System.Windows.Forms.DataGridView();
             this.nightLabel1 = new ReaLTaiizor.Controls.NightLabel();
             this.headerLabel1 = new ReaLTaiizor.Controls.HeaderLabel();
-            this.date_tiempo = new System.Windows.Forms.DateTimePicker();
-            this.nightLabel2 = new ReaLTaiizor.Controls.NightLabel();
-            this.txt_correo = new System.Windows.Forms.TextBox();
-            this.table_cliente = new System.Windows.Forms.DataGridView();
-            this.tab_consult = new System.Windows.Forms.TabPage();
-            this.nightLabel3 = new ReaLTaiizor.Controls.NightLabel();
-            this.txt_buscar = new System.Windows.Forms.TextBox();
-            this.btn_buscar_cli = new ReaLTaiizor.Controls.Button();
-            this.rbtn_documento = new System.Windows.Forms.RadioButton();
-            this.rbt_nombre = new System.Windows.Forms.RadioButton();
-            this.rbtn_correo = new System.Windows.Forms.RadioButton();
             this.nightPanel1.SuspendLayout();
             this.panel1.SuspendLayout();
             this.hope_tap.SuspendLayout();
@@ -137,8 +138,8 @@
             this.panel_datos_laborales.SuspendLayout();
             this.tab_refe.SuspendLayout();
             this.panel_refe_perso.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.table_cliente)).BeginInit();
             this.tab_consult.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.table_cliente)).BeginInit();
             this.SuspendLayout();
             // 
             // nightPanel1
@@ -304,6 +305,26 @@
             this.panel_estado_credi.SectionHeaderTextColor = System.Drawing.Color.Empty;
             this.panel_estado_credi.Size = new System.Drawing.Size(920, 126);
             this.panel_estado_credi.TabIndex = 12;
+            // 
+            // txt_correo
+            // 
+            this.txt_correo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_correo.Location = new System.Drawing.Point(648, 85);
+            this.txt_correo.Name = "txt_correo";
+            this.txt_correo.Size = new System.Drawing.Size(220, 23);
+            this.txt_correo.TabIndex = 15;
+            // 
+            // nightLabel2
+            // 
+            this.nightLabel2.AutoSize = true;
+            this.nightLabel2.BackColor = System.Drawing.Color.Transparent;
+            this.nightLabel2.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.nightLabel2.ForeColor = System.Drawing.Color.LightGray;
+            this.nightLabel2.Location = new System.Drawing.Point(645, 54);
+            this.nightLabel2.Name = "nightLabel2";
+            this.nightLabel2.Size = new System.Drawing.Size(105, 15);
+            this.nightLabel2.TabIndex = 14;
+            this.nightLabel2.Text = "Correo electronico";
             // 
             // cmb_estado
             // 
@@ -756,6 +777,7 @@
             this.btn_buscar_ga.TabIndex = 17;
             this.btn_buscar_ga.Text = "Buscar Persona";
             this.btn_buscar_ga.TextAlignment = System.Drawing.StringAlignment.Center;
+            this.btn_buscar_ga.Click += new System.EventHandler(this.btn_buscar_ga_Click);
             // 
             // btn_regi
             // 
@@ -968,6 +990,13 @@
             this.panel_datos_laborales.Size = new System.Drawing.Size(920, 125);
             this.panel_datos_laborales.TabIndex = 19;
             // 
+            // date_tiempo
+            // 
+            this.date_tiempo.Location = new System.Drawing.Point(350, 70);
+            this.date_tiempo.Name = "date_tiempo";
+            this.date_tiempo.Size = new System.Drawing.Size(179, 23);
+            this.date_tiempo.TabIndex = 16;
+            // 
             // txt_tel_empresa
             // 
             this.txt_tel_empresa.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
@@ -1170,13 +1199,130 @@
             this.lbl_tel1.TabIndex = 1;
             this.lbl_tel1.Text = "Telefono de referencia 1";
             // 
+            // tab_consult
+            // 
+            this.tab_consult.Controls.Add(this.rbtn_correo);
+            this.tab_consult.Controls.Add(this.rbt_nombre);
+            this.tab_consult.Controls.Add(this.rbtn_documento);
+            this.tab_consult.Controls.Add(this.btn_buscar_cli);
+            this.tab_consult.Controls.Add(this.txt_buscar);
+            this.tab_consult.Controls.Add(this.nightLabel3);
+            this.tab_consult.Controls.Add(this.table_cliente);
+            this.tab_consult.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tab_consult.Location = new System.Drawing.Point(0, 35);
+            this.tab_consult.Name = "tab_consult";
+            this.tab_consult.Size = new System.Drawing.Size(932, 430);
+            this.tab_consult.TabIndex = 5;
+            this.tab_consult.Text = "Consulta cliente";
+            this.tab_consult.UseVisualStyleBackColor = true;
+            // 
+            // rbtn_correo
+            // 
+            this.rbtn_correo.AutoSize = true;
+            this.rbtn_correo.ForeColor = System.Drawing.Color.Black;
+            this.rbtn_correo.Location = new System.Drawing.Point(307, 14);
+            this.rbtn_correo.Name = "rbtn_correo";
+            this.rbtn_correo.Size = new System.Drawing.Size(63, 19);
+            this.rbtn_correo.TabIndex = 24;
+            this.rbtn_correo.TabStop = true;
+            this.rbtn_correo.Text = "Correo";
+            this.rbtn_correo.UseVisualStyleBackColor = true;
+            // 
+            // rbt_nombre
+            // 
+            this.rbt_nombre.AutoSize = true;
+            this.rbt_nombre.ForeColor = System.Drawing.Color.Black;
+            this.rbt_nombre.Location = new System.Drawing.Point(218, 14);
+            this.rbt_nombre.Name = "rbt_nombre";
+            this.rbt_nombre.Size = new System.Drawing.Size(71, 19);
+            this.rbt_nombre.TabIndex = 23;
+            this.rbt_nombre.TabStop = true;
+            this.rbt_nombre.Text = "Nombre";
+            this.rbt_nombre.UseVisualStyleBackColor = true;
+            // 
+            // rbtn_documento
+            // 
+            this.rbtn_documento.AutoSize = true;
+            this.rbtn_documento.ForeColor = System.Drawing.Color.Black;
+            this.rbtn_documento.Location = new System.Drawing.Point(121, 14);
+            this.rbtn_documento.Name = "rbtn_documento";
+            this.rbtn_documento.Size = new System.Drawing.Size(91, 19);
+            this.rbtn_documento.TabIndex = 22;
+            this.rbtn_documento.TabStop = true;
+            this.rbtn_documento.Text = "Documento";
+            this.rbtn_documento.UseVisualStyleBackColor = true;
+            // 
+            // btn_buscar_cli
+            // 
+            this.btn_buscar_cli.BackColor = System.Drawing.Color.Transparent;
+            this.btn_buscar_cli.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
+            this.btn_buscar_cli.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btn_buscar_cli.EnteredBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(165)))), ((int)(((byte)(37)))), ((int)(((byte)(37)))));
+            this.btn_buscar_cli.EnteredColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
+            this.btn_buscar_cli.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_buscar_cli.Image = null;
+            this.btn_buscar_cli.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btn_buscar_cli.InactiveColor = System.Drawing.Color.Teal;
+            this.btn_buscar_cli.Location = new System.Drawing.Point(605, 5);
+            this.btn_buscar_cli.Name = "btn_buscar_cli";
+            this.btn_buscar_cli.PressedBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(165)))), ((int)(((byte)(37)))), ((int)(((byte)(37)))));
+            this.btn_buscar_cli.PressedColor = System.Drawing.Color.FromArgb(((int)(((byte)(165)))), ((int)(((byte)(37)))), ((int)(((byte)(37)))));
+            this.btn_buscar_cli.Size = new System.Drawing.Size(85, 32);
+            this.btn_buscar_cli.TabIndex = 18;
+            this.btn_buscar_cli.Text = "Buscar Persona";
+            this.btn_buscar_cli.TextAlignment = System.Drawing.StringAlignment.Center;
+            this.btn_buscar_cli.Click += new System.EventHandler(this.btn_buscar_cli_Click);
+            // 
+            // txt_buscar
+            // 
+            this.txt_buscar.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txt_buscar.Location = new System.Drawing.Point(393, 14);
+            this.txt_buscar.Name = "txt_buscar";
+            this.txt_buscar.Size = new System.Drawing.Size(168, 23);
+            this.txt_buscar.TabIndex = 8;
+            // 
+            // nightLabel3
+            // 
+            this.nightLabel3.AutoSize = true;
+            this.nightLabel3.BackColor = System.Drawing.Color.Transparent;
+            this.nightLabel3.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.nightLabel3.ForeColor = System.Drawing.Color.Black;
+            this.nightLabel3.Location = new System.Drawing.Point(16, 14);
+            this.nightLabel3.Name = "nightLabel3";
+            this.nightLabel3.Size = new System.Drawing.Size(80, 15);
+            this.nightLabel3.TabIndex = 1;
+            this.nightLabel3.Text = "Buscar cliente";
+            // 
+            // table_cliente
+            // 
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
+            this.table_cliente.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            this.table_cliente.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.table_cliente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.table_cliente.DefaultCellStyle = dataGridViewCellStyle4;
+            this.table_cliente.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.table_cliente.GridColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.table_cliente.Location = new System.Drawing.Point(0, 61);
+            this.table_cliente.Name = "table_cliente";
+            this.table_cliente.Size = new System.Drawing.Size(932, 369);
+            this.table_cliente.TabIndex = 0;
+            this.table_cliente.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.table_cliente_CellContentClick);
+            // 
             // nightLabel1
             // 
             this.nightLabel1.AutoSize = true;
             this.nightLabel1.BackColor = System.Drawing.Color.Transparent;
             this.nightLabel1.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.nightLabel1.ForeColor = System.Drawing.Color.Gainsboro;
-            this.nightLabel1.Location = new System.Drawing.Point(684, -14);
+            this.nightLabel1.Location = new System.Drawing.Point(617, -3);
             this.nightLabel1.Name = "nightLabel1";
             this.nightLabel1.Padding = new System.Windows.Forms.Padding(18, 15, 18, 0);
             this.nightLabel1.Size = new System.Drawing.Size(258, 30);
@@ -1196,147 +1342,6 @@
             this.headerLabel1.TabIndex = 1;
             this.headerLabel1.Text = "Clientes";
             this.headerLabel1.Click += new System.EventHandler(this.headerLabel1_Click);
-            // 
-            // date_tiempo
-            // 
-            this.date_tiempo.Location = new System.Drawing.Point(350, 70);
-            this.date_tiempo.Name = "date_tiempo";
-            this.date_tiempo.Size = new System.Drawing.Size(179, 23);
-            this.date_tiempo.TabIndex = 16;
-            // 
-            // nightLabel2
-            // 
-            this.nightLabel2.AutoSize = true;
-            this.nightLabel2.BackColor = System.Drawing.Color.Transparent;
-            this.nightLabel2.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.nightLabel2.ForeColor = System.Drawing.Color.LightGray;
-            this.nightLabel2.Location = new System.Drawing.Point(645, 54);
-            this.nightLabel2.Name = "nightLabel2";
-            this.nightLabel2.Size = new System.Drawing.Size(105, 15);
-            this.nightLabel2.TabIndex = 14;
-            this.nightLabel2.Text = "Correo electronico";
-            // 
-            // txt_correo
-            // 
-            this.txt_correo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_correo.Location = new System.Drawing.Point(648, 85);
-            this.txt_correo.Name = "txt_correo";
-            this.txt_correo.Size = new System.Drawing.Size(220, 23);
-            this.txt_correo.TabIndex = 15;
-            // 
-            // table_cliente
-            // 
-            this.table_cliente.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.table_cliente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.table_cliente.DefaultCellStyle = dataGridViewCellStyle1;
-            this.table_cliente.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.table_cliente.GridColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.table_cliente.Location = new System.Drawing.Point(0, 61);
-            this.table_cliente.Name = "table_cliente";
-            this.table_cliente.Size = new System.Drawing.Size(932, 369);
-            this.table_cliente.TabIndex = 0;
-            this.table_cliente.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.table_cliente_CellContentClick);
-            // 
-            // tab_consult
-            // 
-            this.tab_consult.Controls.Add(this.rbtn_correo);
-            this.tab_consult.Controls.Add(this.rbt_nombre);
-            this.tab_consult.Controls.Add(this.rbtn_documento);
-            this.tab_consult.Controls.Add(this.btn_buscar_cli);
-            this.tab_consult.Controls.Add(this.txt_buscar);
-            this.tab_consult.Controls.Add(this.nightLabel3);
-            this.tab_consult.Controls.Add(this.table_cliente);
-            this.tab_consult.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tab_consult.Location = new System.Drawing.Point(0, 35);
-            this.tab_consult.Name = "tab_consult";
-            this.tab_consult.Size = new System.Drawing.Size(932, 430);
-            this.tab_consult.TabIndex = 5;
-            this.tab_consult.Text = "Consulta cliente";
-            this.tab_consult.UseVisualStyleBackColor = true;
-            // 
-            // nightLabel3
-            // 
-            this.nightLabel3.AutoSize = true;
-            this.nightLabel3.BackColor = System.Drawing.Color.Transparent;
-            this.nightLabel3.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.nightLabel3.ForeColor = System.Drawing.Color.Black;
-            this.nightLabel3.Location = new System.Drawing.Point(16, 14);
-            this.nightLabel3.Name = "nightLabel3";
-            this.nightLabel3.Size = new System.Drawing.Size(80, 15);
-            this.nightLabel3.TabIndex = 1;
-            this.nightLabel3.Text = "Buscar cliente";
-            // 
-            // txt_buscar
-            // 
-            this.txt_buscar.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txt_buscar.Location = new System.Drawing.Point(545, 20);
-            this.txt_buscar.Name = "txt_buscar";
-            this.txt_buscar.Size = new System.Drawing.Size(168, 23);
-            this.txt_buscar.TabIndex = 8;
-            // 
-            // btn_buscar_cli
-            // 
-            this.btn_buscar_cli.BackColor = System.Drawing.Color.Transparent;
-            this.btn_buscar_cli.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
-            this.btn_buscar_cli.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn_buscar_cli.EnteredBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(165)))), ((int)(((byte)(37)))), ((int)(((byte)(37)))));
-            this.btn_buscar_cli.EnteredColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(34)))), ((int)(((byte)(37)))));
-            this.btn_buscar_cli.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_buscar_cli.Image = null;
-            this.btn_buscar_cli.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btn_buscar_cli.InactiveColor = System.Drawing.Color.Teal;
-            this.btn_buscar_cli.Location = new System.Drawing.Point(735, 8);
-            this.btn_buscar_cli.Name = "btn_buscar_cli";
-            this.btn_buscar_cli.PressedBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(165)))), ((int)(((byte)(37)))), ((int)(((byte)(37)))));
-            this.btn_buscar_cli.PressedColor = System.Drawing.Color.FromArgb(((int)(((byte)(165)))), ((int)(((byte)(37)))), ((int)(((byte)(37)))));
-            this.btn_buscar_cli.Size = new System.Drawing.Size(104, 41);
-            this.btn_buscar_cli.TabIndex = 18;
-            this.btn_buscar_cli.Text = "Buscar Persona";
-            this.btn_buscar_cli.TextAlignment = System.Drawing.StringAlignment.Center;
-            this.btn_buscar_cli.Click += new System.EventHandler(this.btn_buscar_cli_Click);
-            // 
-            // rbtn_documento
-            // 
-            this.rbtn_documento.AutoSize = true;
-            this.rbtn_documento.ForeColor = System.Drawing.Color.Black;
-            this.rbtn_documento.Location = new System.Drawing.Point(121, 14);
-            this.rbtn_documento.Name = "rbtn_documento";
-            this.rbtn_documento.Size = new System.Drawing.Size(91, 19);
-            this.rbtn_documento.TabIndex = 22;
-            this.rbtn_documento.TabStop = true;
-            this.rbtn_documento.Text = "Documento";
-            this.rbtn_documento.UseVisualStyleBackColor = true;
-            // 
-            // rbt_nombre
-            // 
-            this.rbt_nombre.AutoSize = true;
-            this.rbt_nombre.ForeColor = System.Drawing.Color.Black;
-            this.rbt_nombre.Location = new System.Drawing.Point(249, 14);
-            this.rbt_nombre.Name = "rbt_nombre";
-            this.rbt_nombre.Size = new System.Drawing.Size(71, 19);
-            this.rbt_nombre.TabIndex = 23;
-            this.rbt_nombre.TabStop = true;
-            this.rbt_nombre.Text = "Nombre";
-            this.rbt_nombre.UseVisualStyleBackColor = true;
-            // 
-            // rbtn_correo
-            // 
-            this.rbtn_correo.AutoSize = true;
-            this.rbtn_correo.ForeColor = System.Drawing.Color.Black;
-            this.rbtn_correo.Location = new System.Drawing.Point(382, 14);
-            this.rbtn_correo.Name = "rbtn_correo";
-            this.rbtn_correo.Size = new System.Drawing.Size(63, 19);
-            this.rbtn_correo.TabIndex = 24;
-            this.rbtn_correo.TabStop = true;
-            this.rbtn_correo.Text = "Correo";
-            this.rbtn_correo.UseVisualStyleBackColor = true;
             // 
             // cliente_control
             // 
@@ -1372,9 +1377,9 @@
             this.tab_refe.ResumeLayout(false);
             this.panel_refe_perso.ResumeLayout(false);
             this.panel_refe_perso.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.table_cliente)).EndInit();
             this.tab_consult.ResumeLayout(false);
             this.tab_consult.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.table_cliente)).EndInit();
             this.ResumeLayout(false);
 
         }
