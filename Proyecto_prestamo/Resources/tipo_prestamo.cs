@@ -16,5 +16,15 @@ namespace Proyecto_prestamo.Resources
         {
             InitializeComponent();
         }
+
+        private void tab_datos_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbl_doc_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
