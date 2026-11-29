@@ -140,6 +140,8 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="cedula.cs" />
+    <Compile Include="consulta.cs" />
     <Compile Include="data\Db.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
@@ -161,6 +163,7 @@
     <Compile Include="cliente_control.Designer.cs">
       <DependentUpon>cliente_control.cs</DependentUpon>
     </Compile>
+    <Compile Include="Rncservice.cs" />
     <Content Include="imagenes\arrow-rotate-right-solid.png" />
     <Content Include="imagenes\circle-xmark-solid %281%29.png" />
     <Content Include="imagenes\circle-xmark-solid.png" />
