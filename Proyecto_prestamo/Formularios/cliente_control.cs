@@ -13,6 +13,9 @@ namespace Proyecto_prestamo
         {
             InitializeComponent();
             rncService = new RncService(httpClient);
+            this.Dock = DockStyle.Fill;
+            this.Margin = Padding.Empty;
+            this.AutoScaleMode = AutoScaleMode.None;
 
             table_cliente.EnableHeadersVisualStyles = false;
             table_cliente.ColumnHeadersDefaultCellStyle.ForeColor = Color.Black;
@@ -31,8 +34,8 @@ namespace Proyecto_prestamo
 
         private readonly RncService rncService;
 
-        private MySqlConnection conexion = new MySqlConnection(
- "server=localhost;database=sistema_prestamos;uid=root;pwd=greciamora;"
+        private readonly MySqlConnection conexion = new MySqlConnection(
+"server=localhost;database=sistema_prestamos;uid=root;pwd=greciamora;"
 );
 
         public void llenar_tabla()
@@ -69,7 +72,7 @@ namespace Proyecto_prestamo
                 {
                     conexion.Open();
 
-                
+
                     string buscar = @"SELECT id_cliente  FROM cliente WHERE documento = @documento";
 
                     int clienteId;
@@ -236,7 +239,7 @@ namespace Proyecto_prestamo
             limite_credito = @limite_credito,
             clasificacion = @clasificacion,
             estado = 'Activo'
-        WHERE documento = @documento";  
+        WHERE documento = @documento";
             try
             {
                 {
@@ -270,7 +273,7 @@ namespace Proyecto_prestamo
         {
             if (e.RowIndex >= 0)
             {
-                DataGridViewRow fila = table_cliente.Rows[e.RowIndex];  
+                DataGridViewRow fila = table_cliente.Rows[e.RowIndex];
                 txt_documento.Text = fila.Cells["documento"].Value.ToString();
                 txt_nombre.Text = fila.Cells["nombres"].Value.ToString();
                 txt_apellido.Text = fila.Cells["apellidos"].Value.ToString();
@@ -286,7 +289,7 @@ namespace Proyecto_prestamo
 
         private void btn_buscar_cli_Click(object sender, EventArgs e)
         {
-            string consulta = "";
+            string consulta;
 
             if (rbtn_documento.Checked)
             {
@@ -573,7 +576,7 @@ namespace Proyecto_prestamo
                         idCliente = Convert.ToInt32(resultado);
                     }
 
-                   
+
                     string consulta = @"
                 INSERT INTO clientes_laborales
                 ( id_cliente, empresa,cargo_ocupacion,tiempo_laborando,sueldo,telefono_empresa )
@@ -640,20 +643,20 @@ namespace Proyecto_prestamo
         {
             if (e.KeyChar == (char)Keys.Enter)
                 txt_nombre.Focus();
-           
+
         }
 
         private void txt_nombre_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (e.KeyChar == (char)Keys.Enter)
                 txt_apellido.Focus();
-         
+
         }
 
         private void txt_buscar_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (e.KeyChar == (char)Keys.Enter)
-               btn_buscar_ga_Click(sender, e);
+                btn_buscar_ga_Click(sender, e);
         }
     }
 }

@@ -1,4 +1,5 @@
-﻿using Proyecto_prestamo.Formularios;
+﻿using MySql.Data.MySqlClient;
+using Proyecto_prestamo.Formularios;
 using SistemaPrestamos.Data;
 using System;
 using System.Collections.Generic;
@@ -33,10 +34,56 @@ namespace Proyecto_prestamo
             this.MinimumSize = System.Drawing.Size.Empty;
             this.WindowState = FormWindowState.Maximized;
             panel_nigth.Text = "PRESTAMO HERNANDEZ - : " + username;
+            lbl_user.Text = username;
+            registro();
 
-          
+
 
         }
+
+        private readonly MySqlConnection conexion = new MySqlConnection(
+"server=localhost;database=sistema_prestamos;uid=root;pwd=greciamora;"
+);
+
+        public void registro()
+        {
+            String consulta = "select count(*) as conteo from cliente";
+            try
+            {
+                conexion.Open();
+
+                using (MySqlCommand cmd = new MySqlCommand(consulta, conexion))
+                {
+
+
+                    using (MySqlDataReader reader = cmd.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            lbl_total_cli.Text =
+                                reader["conteo"].ToString();
+                        }
+                        else
+                        {
+
+                        }
+                    }
+                }
+            }
+
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    "Error al buscar préstamo: "
+                    + ex.Message);
+            }
+            finally
+            {
+                conexion.Close();
+            }
+        }
+
+
 
         private void panel1_Click(object sender, EventArgs e)
         {
@@ -71,6 +118,11 @@ namespace Proyecto_prestamo
         private void btn_reci_Click(object sender, EventArgs e)
         {
             MostrarControl(new ingresos());
+        }
+
+        private void btn_das_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

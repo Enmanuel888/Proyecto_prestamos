@@ -16,10 +16,26 @@ namespace Proyecto_prestamo.Formularios
         public ingresos()
         {
             InitializeComponent();
+            this.Dock = DockStyle.Fill;
+            this.Margin = Padding.Empty;
+            this.AutoScaleMode = AutoScaleMode.None;
+            llenar_tabla();
         }
-        private MySqlConnection conexion = new MySqlConnection(
+        private readonly MySqlConnection conexion = new MySqlConnection(
 "server=localhost;database=sistema_prestamos;uid=root;pwd=greciamora;"
 );
+        public void llenar_tabla()
+        {
+            string consulta = "SELECT * FROM recibos_ingreso";
+
+            MySqlDataAdapter adaptador =
+                new MySqlDataAdapter(consulta, conexion);
+
+            DataTable dt = new DataTable();
+            adaptador.Fill(dt);
+
+            tabla_recibos.DataSource = dt;
+        }
 
 
         private void btn_buscar_pres_Click(object sender, EventArgs e)
@@ -110,5 +126,79 @@ namespace Proyecto_prestamo.Formularios
                 conexion.Close();
             }
         }
+
+        private void nightPanel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
+
+        private void txt_montoreci_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btn_buscar_cli_Click(object sender, EventArgs e)
+        {
+            string consulta;
+
+            if (rbtn_documento.Checked)
+            {
+                consulta = @"SELECT * FROM recibos_ingreso WHERE numero LIKE CONCAT('%', @valor, '%')";
+            }
+            else if (rbtn_fecha.Checked)
+            {
+                consulta = @"SELECT * FROM recibos_ingreso WHERE fecha LIKE CONCAT('%', @valor, '%')";
+            }
+
+            else
+            {
+                MessageBox.Show("Seleccione un criterio de búsqueda.");
+                return;
+            }
+
+            try
+            {
+                {
+                    conexion.Open();
+
+                    using (MySqlCommand cmd = new MySqlCommand(consulta, conexion))
+                    {
+                        if (rbtn_fecha.Checked)
+                        {
+                            cmd.Parameters.AddWithValue("@valor",
+                            fecha_busqueda.Text.Trim());
+                        }
+                        else
+                        {
+                            cmd.Parameters.AddWithValue("@valor",
+                           txt_buscar.Text.Trim());
+                        }
+
+
+                        MySqlDataAdapter adaptador =
+                            new MySqlDataAdapter(cmd);
+
+                        DataTable dt = new DataTable();
+
+                        adaptador.Fill(dt);
+
+                        tabla_recibos.DataSource = dt;
+
+                        if (dt.Rows.Count == 0)
+                        {
+                            MessageBox.Show("No se encontraron cliente.");
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al buscar: " + ex.Message);
+            }
+            finally
+            {
+                conexion.Close();
+            }
+        }
+    }
 }
